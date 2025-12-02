@@ -5,7 +5,7 @@ console.log("hello 1")
 // asynchronus code needs to handle 
 
 // is taking time -> it is finished executing and after it is done you want to run something 
-function double(x){
+function double(x) {
     return x * 2
 }
 
@@ -36,7 +36,7 @@ function double(x){
 //                 cb3(`Final Result ${result3}`  )
 
 //             } , 8000 , print)
-        
+
 //         } , 7000 , print)
 
 //     } , 6000, print)
@@ -146,16 +146,200 @@ function double(x){
 //         const data = await prom1
 //         console.log("h2")
 //         console.log(data)
-        
+
 //     } catch (error) {
 //         console.log("h3")
 
 //         console.log(error)
 //     }
-    
+
 
 
 // }
 // console.log("b2")
 // sample()
 // console.log("b3")
+
+
+
+// ES 6 js 
+
+// js -> 2015 -updated -> ES6  
+
+// var / let / const 
+
+// initialize 
+// reinitialize 
+
+//assignment 
+//reassignment
+
+// var name // initilzed a blank variable 
+
+// var name // Reinitiliazed 
+
+// let name1 // initialize
+
+// let name1 // Re initzed not allowed 
+
+
+// var name = "himanshu" // asignment
+
+// name = "Himanshu2" // reassignment 
+
+// var -> all 4 
+
+// let all 3
+
+// const allows 2 assignment , initlize 
+
+// ES6 Js 
+
+// updates 
+
+// desctructing array 
+
+// let nums = [12 , 13 , 23 , 24]
+
+// let [num1 , num2 , num3] = [12 , 13 , 23]
+// console.log(num1 , num2 , num3)
+
+
+// arrayOfVars = nums
+
+// destrcuting objects
+
+// let person = {name : "Himanshu" , className : "CSE" , rollNo : 12}
+
+// let {name , className , rollNo} = person
+
+// console.log(name , className )
+
+
+// spread operator 
+
+// let arr  = [12 , 23 , 34 , 23 , 34  , 567 ]
+
+// let data = Math.max(...arr)
+
+// console.log(data)
+
+// ... // rest operator
+
+// sample -> 100 values 
+// function sample(...nums ){
+//     console.log(nums)
+// }
+// sample(12 , 23 , 34 , 12 , 34 , 4, 454 , 56,  1243 ,345 )
+
+// let person = {
+//     name : "Jack" , 
+//     age : 24 ,
+//     job : null
+// }
+
+// console.log(person.job = null ?? "Working" )
+
+// console.log(person.job && "Unemployed")
+
+
+// for of 
+
+// let arr = [12 , 23 , 4  , 23 , 45 ,453 ,234]
+
+
+// for(let num of arr){
+//     console.log(num)
+// }
+
+let name = "Himanshu"
+
+let age = 123
+
+let student = false
+
+// normal zindagi
+// let person = {
+//     personName : name , 
+//     personAge : age , 
+//     isStudent : student
+// }
+
+// mentos
+// let person2 = {
+//     name  , age , student
+// }
+// console.log(person2)
+
+// let keyNameForName = "FULLLNAME"
+// let person2 = {
+//     [keyNameForName] : "Himanshu"
+// }
+
+// console.log(person2)
+
+
+// let person = {
+//     personName : "Himanshu" , 
+//     personAge : age , 
+//     isStudent : student
+// }
+
+
+// let res = person?.personName
+// console.log(res)
+
+
+// let person = {
+//     fullName: {
+//         backName: {
+//             personName: "Himanshu"
+//         }
+//     },
+//     personAge: age,
+//     isStudent: student
+// };
+
+// let res = person?.fullName?.backName?.personName; // "Himanshu"
+// console.log(res);
+// // not exisitng ???
+// h1>
+// {
+//     person?.personName
+// }
+// <h1>
+//     {/* error  */}
+
+
+// let person = {
+//     name : "himanshu" , 
+//     street : 10 , 
+//     city : "smk",
+//     state : "HR"
+// }
+// console.log(Object.keys(person))
+// console.log(Object.values(person))
+// console.log(Object.entries(person))
+
+// new Object({
+//     name : "himanshu" , 
+//     street : 10 , 
+//     city : "smk",
+//     state : "HR"
+// }
+// )
+
+// object functions are introduced 
+// console.log(person)
+
+
+
+let map = new Map()
+
+map.set("1" , "a")
+map.set(1 , [12 , 23])
+map.set(age , "Thriteen")
+
+console.log(map.get(age))
+console.log(map.get(1))
+console.log(map.has("ages"))
